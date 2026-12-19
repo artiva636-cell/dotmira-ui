@@ -1,0 +1,4 @@
+node_modules/
+.DS_Store
+# Notes for the maintainers, not part of the repository
+SUBMISSION.md

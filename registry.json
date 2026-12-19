@@ -1,0 +1,2144 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "dotmira-ui",
+  "homepage": "https://dotmira.com",
+  "items": [
+    {
+      "name": "advent-door",
+      "type": "registry:component",
+      "title": "Advent Door Transition",
+      "description": "Page transition for React and Tailwind: a click perforates a door around the link, it swings open in 3D with card thickness and a shadow, and the next page grows out of the dark opening behind it. Back closes the door. Hover a link to peek, drag it sideways to open it by hand.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/advent-door/advent-door.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/advent-door.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Advent Door Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "advent-door-demo",
+      "type": "registry:block",
+      "title": "Advent Door Transition demo",
+      "description": "Usage example of Advent Door Transition: installs the component and a ready-to-render demo (AdventDoorDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/advent-door/advent-door.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/advent-door.tsx"
+        },
+        {
+          "path": "registry/advent-door/advent-door-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/advent-door-demo.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Advent Door Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "card-stunt-hero",
+      "type": "registry:block",
+      "title": "Stadium Card Stunt Hero",
+      "description": "Hero section with a stadium card stunt under the headline: row by row, hundreds of flip cards spell a word, then a figure, then a fan wave, and the show repeats. Moving the pointer makes fans flinch and flip their cards, dragging holds cards up, a click or tap starts a wave. React and Tailwind.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/card-stunt-hero/card-stunt-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/card-stunt-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Stadium Card Stunt Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "card-stunt-hero-demo",
+      "type": "registry:block",
+      "title": "Stadium Card Stunt Hero demo",
+      "description": "Usage example of Stadium Card Stunt Hero: installs the component and a ready-to-render demo (CardStuntHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/card-stunt-hero/card-stunt-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/card-stunt-hero.tsx"
+        },
+        {
+          "path": "registry/card-stunt-hero/card-stunt-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/card-stunt-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Stadium Card Stunt Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "chess-replay-scroll",
+      "type": "registry:block",
+      "title": "Chess Replay Scroll",
+      "description": "A pinned scroll section replays a chess game: pieces slide between squares, captured ones go to the edge, an arrow shows each idea and a comment appears beside it. Drag across the board to scrub, click for the next move, hover a piece to trace its route; mate reveals a button.",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/chess-replay-scroll/chess-replay-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/chess-replay-scroll.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Chess Replay Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "chess-replay-scroll-demo",
+      "type": "registry:block",
+      "title": "Chess Replay Scroll demo",
+      "description": "Usage example of Chess Replay Scroll: installs the component and a ready-to-render demo (ChessReplayScrollDemo).",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/chess-replay-scroll/chess-replay-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/chess-replay-scroll.tsx"
+        },
+        {
+          "path": "registry/chess-replay-scroll/chess-replay-scroll-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/chess-replay-scroll-demo.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Chess Replay Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "crate-dig-scroll",
+      "type": "registry:block",
+      "title": "Crate Dig Scroll",
+      "description": "Cards stand in a wooden crate like records, and scrolling tips the sleeves forward one by one: each turns on its bottom edge, falls onto the pack and bounces, and the next waits with its top edge in view. Pointing lifts a sleeve, dragging flips, a click digs to a record.",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/crate-dig-scroll/crate-dig-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/crate-dig-scroll.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Crate Dig Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "crate-dig-scroll-demo",
+      "type": "registry:block",
+      "title": "Crate Dig Scroll demo",
+      "description": "Usage example of Crate Dig Scroll: installs the component and a ready-to-render demo (CrateDigScrollDemo).",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/crate-dig-scroll/crate-dig-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/crate-dig-scroll.tsx"
+        },
+        {
+          "path": "registry/crate-dig-scroll/crate-dig-scroll-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/crate-dig-scroll-demo.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Crate Dig Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "crossword-hero",
+      "type": "registry:block",
+      "title": "Crossword Hero",
+      "description": "Hero section with a crossword from a custom word list: clues light up, letters are typed in, and the solved key word flies into the headline. Pointing at the grid pauses it and lights up a word; a click or tap fills it in, letters can be typed too. React and Tailwind; words and clues are props.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/crossword-hero/crossword-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/crossword-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Crossword Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "crossword-hero-demo",
+      "type": "registry:block",
+      "title": "Crossword Hero demo",
+      "description": "Usage example of Crossword Hero: installs the component and a ready-to-render demo (CrosswordHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/crossword-hero/crossword-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/crossword-hero.tsx"
+        },
+        {
+          "path": "registry/crossword-hero/crossword-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/crossword-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Crossword Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "dappled-light",
+      "type": "registry:component",
+      "title": "Dappled Light Background",
+      "description": "React background on WebGL: sunlight falls on a wall through leaves, every gap casting a soft ellipse of the sun, while a window frame throws crisp bars. A breeze sways the spots and gusts sweep across. The pointer parts the leaves, a click sends a gust, dragging turns the sun; CSS fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/dappled-light/dappled-light.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/dappled-light.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "animated"
+      ],
+      "docs": "Dappled Light Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "dappled-light-demo",
+      "type": "registry:block",
+      "title": "Dappled Light Background demo",
+      "description": "Usage example of Dappled Light Background: installs the component and a ready-to-render demo (DappledLightDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/dappled-light/dappled-light.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/dappled-light.tsx"
+        },
+        {
+          "path": "registry/dappled-light/dappled-light-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/dappled-light-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "animated"
+      ],
+      "docs": "Dappled Light Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "darkroom-hero",
+      "type": "registry:block",
+      "title": "Darkroom Print Hero",
+      "description": "Hero section that develops like a photo print under a red darkroom lamp: headline, links and a contact sheet come through, light tones first. Moving or dragging the pointer stirs the tray and speeds developing; a click rocks it. Then the lamp goes out, the theme colors return. React and Tailwind.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/darkroom-hero/darkroom-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/darkroom-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Darkroom Print Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "darkroom-hero-demo",
+      "type": "registry:block",
+      "title": "Darkroom Print Hero demo",
+      "description": "Usage example of Darkroom Print Hero: installs the component and a ready-to-render demo (DarkroomHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/darkroom-hero/darkroom-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/darkroom-hero.tsx"
+        },
+        {
+          "path": "registry/darkroom-hero/darkroom-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/darkroom-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Darkroom Print Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "directional-blinds",
+      "type": "registry:component",
+      "title": "Directional Blinds",
+      "description": "Page transition for React and Tailwind: vertical slats close over the content in the direction of navigation, the page changes while covered, and the slats open the same way. The next page name can sit on the slats; a hook tells forward from back.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/directional-blinds/directional-blinds.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/directional-blinds.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Directional Blinds by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "directional-blinds-demo",
+      "type": "registry:block",
+      "title": "Directional Blinds demo",
+      "description": "Usage example of Directional Blinds: installs the component and a ready-to-render demo (DirectionalBlindsDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/directional-blinds/directional-blinds.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/directional-blinds.tsx"
+        },
+        {
+          "path": "registry/directional-blinds/directional-blinds-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/directional-blinds-demo.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Directional Blinds by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "fridge-poetry-hero",
+      "type": "registry:block",
+      "title": "Fridge Poetry Hero",
+      "description": "Hero section whose headline is made of word magnets on a fridge door. Every few seconds the magnets peel off, travel without crossing and snap into another wording of the same message. Drag any word to a new spot; a click or tap rearranges the line. React and Tailwind.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/fridge-poetry-hero/fridge-poetry-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/fridge-poetry-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Fridge Poetry Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "fridge-poetry-hero-demo",
+      "type": "registry:block",
+      "title": "Fridge Poetry Hero demo",
+      "description": "Usage example of Fridge Poetry Hero: installs the component and a ready-to-render demo (FridgePoetryHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/fridge-poetry-hero/fridge-poetry-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/fridge-poetry-hero.tsx"
+        },
+        {
+          "path": "registry/fridge-poetry-hero/fridge-poetry-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/fridge-poetry-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Fridge Poetry Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "glass-block-wall",
+      "type": "registry:component",
+      "title": "Glass Block Wall Background",
+      "description": "React background on WebGL: a wall of glass blocks set in mortar, each a thick lens with a pillow face, a beveled rim and pressed waves of its own, bending soft color shapes drifting behind it. The pointer carries a torch behind the glass, a click drops a color, dragging stirs; CSS fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/glass-block-wall/glass-block-wall.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/glass-block-wall.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Glass Block Wall Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "glass-block-wall-demo",
+      "type": "registry:block",
+      "title": "Glass Block Wall Background demo",
+      "description": "Usage example of Glass Block Wall Background: installs the component and a ready-to-render demo (GlassBlockWallDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/glass-block-wall/glass-block-wall.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/glass-block-wall.tsx"
+        },
+        {
+          "path": "registry/glass-block-wall/glass-block-wall-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/glass-block-wall-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Glass Block Wall Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "gravity-swap",
+      "type": "registry:component",
+      "title": "Gravity Swap Transition",
+      "description": "Page transition for React and Tailwind: the blocks of the old page let go one by one, spin and fall out of the frame, then the new page's blocks drop in, bounce and settle in place. Back flips gravity. Grab a block to swing it and pull it down to drop the page.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/gravity-swap/gravity-swap.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/gravity-swap.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Gravity Swap Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "gravity-swap-demo",
+      "type": "registry:block",
+      "title": "Gravity Swap Transition demo",
+      "description": "Usage example of Gravity Swap Transition: installs the component and a ready-to-render demo (GravitySwapDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/gravity-swap/gravity-swap.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/gravity-swap.tsx"
+        },
+        {
+          "path": "registry/gravity-swap/gravity-swap-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/gravity-swap-demo.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Gravity Swap Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "gyroid-maze",
+      "type": "registry:component",
+      "title": "Gyroid Maze Background",
+      "description": "React background on WebGL: a flat cut drifts through a gyroid surface, and its section is a living maze of smooth channels that merge and split, lit by a raking light with soft shadows. The pointer bends the cut and opens the channels, dragging moves it deeper, a tap pours ink; Canvas 2D fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/gyroid-maze/gyroid-maze.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/gyroid-maze.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Gyroid Maze Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "gyroid-maze-demo",
+      "type": "registry:block",
+      "title": "Gyroid Maze Background demo",
+      "description": "Usage example of Gyroid Maze Background: installs the component and a ready-to-render demo (GyroidMazeDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/gyroid-maze/gyroid-maze.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/gyroid-maze.tsx"
+        },
+        {
+          "path": "registry/gyroid-maze/gyroid-maze-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/gyroid-maze-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Gyroid Maze Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "halftone-field",
+      "type": "registry:component",
+      "title": "Halftone Light Field",
+      "description": "React background on WebGL in the style of newspaper halftone print: dot sizes follow slowly drifting pools of light, and the pointer or a tap adds a glow. Props set dot size, gap, speed, contrast and screen angle; colors come from the theme, with a CSS fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/halftone-field/halftone-field.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/halftone-field.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "animated"
+      ],
+      "docs": "Halftone Light Field by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "halftone-field-demo",
+      "type": "registry:block",
+      "title": "Halftone Light Field demo",
+      "description": "Usage example of Halftone Light Field: installs the component and a ready-to-render demo (HalftoneFieldDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/halftone-field/halftone-field.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/halftone-field.tsx"
+        },
+        {
+          "path": "registry/halftone-field/halftone-field-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/halftone-field-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "animated"
+      ],
+      "docs": "Halftone Light Field by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "mobile-sculpture-hero",
+      "type": "registry:block",
+      "title": "Hanging Mobile Hero",
+      "description": "Hero section with a balanced hanging mobile above the headline: plates with short benefits and the main button turn edge-on and back on thin wires. The pointer blows a breeze, a click or tap pushes a plate, and a plate can be pulled and let go to swing. React and Tailwind.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/mobile-sculpture-hero/mobile-sculpture-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/mobile-sculpture-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Hanging Mobile Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "mobile-sculpture-hero-demo",
+      "type": "registry:block",
+      "title": "Hanging Mobile Hero demo",
+      "description": "Usage example of Hanging Mobile Hero: installs the component and a ready-to-render demo (MobileSculptureHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/mobile-sculpture-hero/mobile-sculpture-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/mobile-sculpture-hero.tsx"
+        },
+        {
+          "path": "registry/mobile-sculpture-hero/mobile-sculpture-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/mobile-sculpture-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Hanging Mobile Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "modular-synth-landing",
+      "type": "registry:block",
+      "title": "Modular Synth Landing Page",
+      "description": "Landing page template built as a modular synth rack: every section is a module with jacks, patch cables sag between them and carry pulses in time with a step sequencer. The pointer bends the wave on an oscilloscope, knobs turn, a plug pulled out springs back. React and Tailwind, light and dark.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/modular-synth-landing/modular-synth-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/modular-synth-landing.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Modular Synth Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "modular-synth-landing-demo",
+      "type": "registry:block",
+      "title": "Modular Synth Landing Page demo",
+      "description": "Usage example of Modular Synth Landing Page: installs the component and a ready-to-render demo (ModularSynthLandingDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/modular-synth-landing/modular-synth-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/modular-synth-landing.tsx"
+        },
+        {
+          "path": "registry/modular-synth-landing/modular-synth-landing-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/modular-synth-landing-demo.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Modular Synth Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "museum-landing",
+      "type": "registry:block",
+      "title": "Museum Exhibition Landing Page",
+      "description": "Landing page template as a museum exhibition: features hang as framed exhibits with wall labels, ceiling spotlights sweep the walls and one follows the pointer, a visitor walks the floor plan whose numbers lead to the pieces. Guestbook reviews, ticket desk. React and Tailwind, light and dark.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/museum-landing/museum-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/museum-landing.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Museum Exhibition Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "museum-landing-demo",
+      "type": "registry:block",
+      "title": "Museum Exhibition Landing Page demo",
+      "description": "Usage example of Museum Exhibition Landing Page: installs the component and a ready-to-render demo (MuseumLandingDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/museum-landing/museum-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/museum-landing.tsx"
+        },
+        {
+          "path": "registry/museum-landing/museum-landing-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/museum-landing-demo.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Museum Exhibition Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "pencil-ink-scroll",
+      "type": "registry:block",
+      "title": "Pencil to Ink Scroll",
+      "description": "Illustrations pass through three stages of a comic page on scroll: a blue pencil sketch with unsure repeats, ink over the right lines with a broad nib, then flat theme colors and hatched shadows. The pointer inks the lines it crosses, and a click floods a shape with color.",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/pencil-ink-scroll/pencil-ink-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/pencil-ink-scroll.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Pencil to Ink Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "pencil-ink-scroll-demo",
+      "type": "registry:block",
+      "title": "Pencil to Ink Scroll demo",
+      "description": "Usage example of Pencil to Ink Scroll: installs the component and a ready-to-render demo (PencilInkScrollDemo).",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/pencil-ink-scroll/pencil-ink-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/pencil-ink-scroll.tsx"
+        },
+        {
+          "path": "registry/pencil-ink-scroll/pencil-ink-scroll-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/pencil-ink-scroll-demo.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Pencil to Ink Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "pin-art-field",
+      "type": "registry:component",
+      "title": "Pin Art Field Background",
+      "description": "React background on WebGL: a pin art board seen at an angle, metal pins with flat heads and long shadows. Hidden shapes and letters press in from behind; the pins slide out at once and sink back one by one, leaving traces. The pointer presses pins in, a click pushes a ball out; 2D canvas fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/pin-art-field/pin-art-field.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/pin-art-field.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Pin Art Field Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "pin-art-field-demo",
+      "type": "registry:block",
+      "title": "Pin Art Field Background demo",
+      "description": "Usage example of Pin Art Field Background: installs the component and a ready-to-render demo (PinArtFieldDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/pin-art-field/pin-art-field.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/pin-art-field.tsx"
+        },
+        {
+          "path": "registry/pin-art-field/pin-art-field-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/pin-art-field-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Pin Art Field Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "pleat-fold",
+      "type": "registry:component",
+      "title": "Pleat Fold Transition",
+      "description": "Page transition for React and Tailwind: a copy of the old page folds like an accordion into shaded 3D pleats up to the top edge, and the new page unfolds from it the same way; going back works from the bottom edge. The page can also be folded by hand with a drag.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/pleat-fold/pleat-fold.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/pleat-fold.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Pleat Fold Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "pleat-fold-demo",
+      "type": "registry:block",
+      "title": "Pleat Fold Transition demo",
+      "description": "Usage example of Pleat Fold Transition: installs the component and a ready-to-render demo (PleatFoldDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/pleat-fold/pleat-fold.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/pleat-fold.tsx"
+        },
+        {
+          "path": "registry/pleat-fold/pleat-fold-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/pleat-fold-demo.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Pleat Fold Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "plotter-hero",
+      "type": "registry:block",
+      "title": "Pen Plotter Hero",
+      "description": "Hero section with a pen plotter that letters the headline in single-stroke type, underlines it and adds a small diagram, then feeds the sheet out and takes the next pen. Hovering steers the carriage, a drag draws with the pen down, a click plots a mark. React and Tailwind.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/plotter-hero/plotter-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/plotter-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Pen Plotter Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "plotter-hero-demo",
+      "type": "registry:block",
+      "title": "Pen Plotter Hero demo",
+      "description": "Usage example of Pen Plotter Hero: installs the component and a ready-to-render demo (PlotterHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/plotter-hero/plotter-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/plotter-hero.tsx"
+        },
+        {
+          "path": "registry/plotter-hero/plotter-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/plotter-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Pen Plotter Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "projector-hero",
+      "type": "registry:block",
+      "title": "Overhead Projector Hero",
+      "description": "Hero section on an overhead projector: sheets slide onto the glass one by one, the headline, a marker arrow to the button and a highlighted word, then come off and the show repeats. The pen's shadow follows the pointer, sheets can be dragged, a click or tap lays the next one. React and Tailwind.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/projector-hero/projector-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/projector-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Overhead Projector Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "projector-hero-demo",
+      "type": "registry:block",
+      "title": "Overhead Projector Hero demo",
+      "description": "Usage example of Overhead Projector Hero: installs the component and a ready-to-render demo (ProjectorHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/projector-hero/projector-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/projector-hero.tsx"
+        },
+        {
+          "path": "registry/projector-hero/projector-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/projector-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Overhead Projector Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "rack-focus-scroll",
+      "type": "registry:block",
+      "title": "Rack Focus Scroll",
+      "description": "Statements stand one behind another like objects on a table, and scrolling racks the focus from card to card: the rest soften by the real circle of confusion, lights behind open into bokeh, a focus ring shows meters, feet and depth of field. Pointing at a card focuses it, dragging turns the ring.",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/rack-focus-scroll/rack-focus-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/rack-focus-scroll.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Rack Focus Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "rack-focus-scroll-demo",
+      "type": "registry:block",
+      "title": "Rack Focus Scroll demo",
+      "description": "Usage example of Rack Focus Scroll: installs the component and a ready-to-render demo (RackFocusScrollDemo).",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/rack-focus-scroll/rack-focus-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/rack-focus-scroll.tsx"
+        },
+        {
+          "path": "registry/rack-focus-scroll/rack-focus-scroll-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/rack-focus-scroll-demo.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Rack Focus Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "sandpile-bloom",
+      "type": "registry:component",
+      "title": "Sandpile Bloom Background",
+      "description": "React background on WebGL that grows lace from the abelian sandpile rule: sand falls on one to three points, a cell with four grains spills to its neighbors, and soft avalanches sweep the grid. Moving the pointer sprinkles sand, dragging draws a trail, a click drops a handful; Canvas 2D fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/sandpile-bloom/sandpile-bloom.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/sandpile-bloom.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "animated"
+      ],
+      "docs": "Sandpile Bloom Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "sandpile-bloom-demo",
+      "type": "registry:block",
+      "title": "Sandpile Bloom Background demo",
+      "description": "Usage example of Sandpile Bloom Background: installs the component and a ready-to-render demo (SandpileBloomDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/sandpile-bloom/sandpile-bloom.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/sandpile-bloom.tsx"
+        },
+        {
+          "path": "registry/sandpile-bloom/sandpile-bloom-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/sandpile-bloom-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "animated"
+      ],
+      "docs": "Sandpile Bloom Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "shibori-dye",
+      "type": "registry:component",
+      "title": "Shibori Dye Background",
+      "description": "React background on WebGL: cotton is dipped in indigo after shibori binding, and itajime boards, kumo spider circles or arashi pole stripes stay white with feathered edges as the vat line rises. The pointer wets the cloth, a drag paints dye, a tap drops it; Canvas 2D fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/shibori-dye/shibori-dye.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/shibori-dye.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Shibori Dye Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "shibori-dye-demo",
+      "type": "registry:block",
+      "title": "Shibori Dye Background demo",
+      "description": "Usage example of Shibori Dye Background: installs the component and a ready-to-render demo (ShiboriDyeDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/shibori-dye/shibori-dye.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/shibori-dye.tsx"
+        },
+        {
+          "path": "registry/shibori-dye/shibori-dye-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/shibori-dye-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Shibori Dye Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "sitemap-reroot",
+      "type": "registry:component",
+      "title": "Sitemap Reroot Transition",
+      "description": "Page transition for React and Tailwind: the page folds into its node on a radial site map, the tree turns until the destination sits in the middle, the route between the two pages lights up, then the new page unfolds. Peek under an edge, drag or tap to fold, pick any node.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/sitemap-reroot/sitemap-reroot.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/sitemap-reroot.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Sitemap Reroot Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "sitemap-reroot-demo",
+      "type": "registry:block",
+      "title": "Sitemap Reroot Transition demo",
+      "description": "Usage example of Sitemap Reroot Transition: installs the component and a ready-to-render demo (SitemapRerootDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/sitemap-reroot/sitemap-reroot.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/sitemap-reroot.tsx"
+        },
+        {
+          "path": "registry/sitemap-reroot/sitemap-reroot-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/sitemap-reroot-demo.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Sitemap Reroot Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "skeleton-morph",
+      "type": "registry:component",
+      "title": "Skeleton Morph Transition",
+      "description": "Page transition for React and Next.js: the blocks of the old page turn into loading skeletons, the skeletons move and resize into the layout of the new page, extra ones fade, missing ones grow, and the new content appears inside them. Blocks are marked with one attribute.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/skeleton-morph/skeleton-morph.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/skeleton-morph.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Skeleton Morph Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "skeleton-morph-demo",
+      "type": "registry:block",
+      "title": "Skeleton Morph Transition demo",
+      "description": "Usage example of Skeleton Morph Transition: installs the component and a ready-to-render demo (SkeletonMorphDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/skeleton-morph/skeleton-morph.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/skeleton-morph.tsx"
+        },
+        {
+          "path": "registry/skeleton-morph/skeleton-morph-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/skeleton-morph-demo.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Skeleton Morph Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "slice-scan-scroll",
+      "type": "registry:block",
+      "title": "Slice Scan Scroll",
+      "description": "A pinned scroll section moves a cutting plane through a solid object and draws its true cross-section, layer by layer, with the slices already passed stacked faintly behind it. Moving the pointer tilts the plane and names the material under it, dragging scans, a click goes to the next callout.",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/slice-scan-scroll/slice-scan-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/slice-scan-scroll.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Slice Scan Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "slice-scan-scroll-demo",
+      "type": "registry:block",
+      "title": "Slice Scan Scroll demo",
+      "description": "Usage example of Slice Scan Scroll: installs the component and a ready-to-render demo (SliceScanScrollDemo).",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/slice-scan-scroll/slice-scan-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/slice-scan-scroll.tsx"
+        },
+        {
+          "path": "registry/slice-scan-scroll/slice-scan-scroll-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/slice-scan-scroll-demo.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Slice Scan Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "sliding-puzzle",
+      "type": "registry:component",
+      "title": "Sliding Puzzle Transition",
+      "description": "Page transition for React and Tailwind: the old page is cut into tiles, one drops out and the rest shuffle with real sliding puzzle moves; then the tiles turn into the new page and slide home with the same moves reversed. A tile can be dragged, and a tap shuffles.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/sliding-puzzle/sliding-puzzle.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/sliding-puzzle.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Sliding Puzzle Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "sliding-puzzle-demo",
+      "type": "registry:block",
+      "title": "Sliding Puzzle Transition demo",
+      "description": "Usage example of Sliding Puzzle Transition: installs the component and a ready-to-render demo (SlidingPuzzleDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/sliding-puzzle/sliding-puzzle.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/sliding-puzzle.tsx"
+        },
+        {
+          "path": "registry/sliding-puzzle/sliding-puzzle-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/sliding-puzzle-demo.tsx"
+        }
+      ],
+      "categories": [
+        "transitions",
+        "page"
+      ],
+      "docs": "Sliding Puzzle Transition by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "soap-film",
+      "type": "registry:component",
+      "title": "Soap Film Background",
+      "description": "React background on WebGL that shows a soap film draining under gravity: colors come from thin-film interference computed per wavelength, with a black film at the top and swirling bands below. The pointer stirs the film. Props set thickness, speed and color strength; CSS fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/soap-film/soap-film.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/soap-film.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "animated"
+      ],
+      "docs": "Soap Film Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "soap-film-demo",
+      "type": "registry:block",
+      "title": "Soap Film Background demo",
+      "description": "Usage example of Soap Film Background: installs the component and a ready-to-render demo (SoapFilmDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/soap-film/soap-film.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/soap-film.tsx"
+        },
+        {
+          "path": "registry/soap-film/soap-film-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/soap-film-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "animated"
+      ],
+      "docs": "Soap Film Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "spreadsheet-landing",
+      "type": "registry:block",
+      "title": "Spreadsheet Landing Page",
+      "description": "Landing page template built as a spreadsheet: formula bar, column letters, row numbers, a merged heading cell, a calculator that really recalculates, feature rows with formulas, a comparison table, testimonials as cell notes and sheet tabs for navigation. React and Tailwind, light and dark themes.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/spreadsheet-landing/spreadsheet-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/spreadsheet-landing.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Spreadsheet Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "spreadsheet-landing-demo",
+      "type": "registry:block",
+      "title": "Spreadsheet Landing Page demo",
+      "description": "Usage example of Spreadsheet Landing Page: installs the component and a ready-to-render demo (SpreadsheetLandingDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/spreadsheet-landing/spreadsheet-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/spreadsheet-landing.tsx"
+        },
+        {
+          "path": "registry/spreadsheet-landing/spreadsheet-landing-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/spreadsheet-landing-demo.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Spreadsheet Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "titration-scroll",
+      "type": "registry:block",
+      "title": "Titration Scroll",
+      "description": "A pinned scroll section with a burette over a flask on a stirrer: scrolling lets drops fall, each one blooms pink and is stirred away, the divisions of the scale reveal the steps, and one drop at the endpoint turns the whole flask. Click for a drop, hold to pour, drag to titrate.",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/titration-scroll/titration-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/titration-scroll.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "progress"
+      ],
+      "docs": "Titration Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "titration-scroll-demo",
+      "type": "registry:block",
+      "title": "Titration Scroll demo",
+      "description": "Usage example of Titration Scroll: installs the component and a ready-to-render demo (TitrationScrollDemo).",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/titration-scroll/titration-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/titration-scroll.tsx"
+        },
+        {
+          "path": "registry/titration-scroll/titration-scroll-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/titration-scroll-demo.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "progress"
+      ],
+      "docs": "Titration Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "trick-shot-hero",
+      "type": "registry:block",
+      "title": "Trick Shot Hero",
+      "description": "Hero section with a pool table under the headline: lettered balls break from a rack, collide, bounce off the cushions and come to rest in one row that spells a word, the cue ball as its full stop. The cue follows the pointer, a click or tap shoots, dragging back adds power. React and Tailwind.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/trick-shot-hero/trick-shot-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/trick-shot-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Trick Shot Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "trick-shot-hero-demo",
+      "type": "registry:block",
+      "title": "Trick Shot Hero demo",
+      "description": "Usage example of Trick Shot Hero: installs the component and a ready-to-render demo (TrickShotHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/trick-shot-hero/trick-shot-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/trick-shot-hero.tsx"
+        },
+        {
+          "path": "registry/trick-shot-hero/trick-shot-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/trick-shot-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Trick Shot Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "typecase-scroll",
+      "type": "registry:block",
+      "title": "Type Case Scroll",
+      "description": "A pinned scroll section sets a paragraph by hand: each letter flies from its own cell of a type case into the composing stick, the spaces widen until the line is flush, and the line drops into the page. Drag to set or distribute, click for the next word, point at a letter to trace its cell.",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/typecase-scroll/typecase-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/typecase-scroll.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Type Case Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "typecase-scroll-demo",
+      "type": "registry:block",
+      "title": "Type Case Scroll demo",
+      "description": "Usage example of Type Case Scroll: installs the component and a ready-to-render demo (TypecaseScrollDemo).",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/typecase-scroll/typecase-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/typecase-scroll.tsx"
+        },
+        {
+          "path": "registry/typecase-scroll/typecase-scroll-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/typecase-scroll-demo.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Type Case Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "typewritten-landing",
+      "type": "registry:block",
+      "title": "Typewritten Landing Page",
+      "description": "Landing page template for a developer tool, laid out as a typed document: monospace text on CSS paper, a terminal that types commands and prints output in a loop, index-card features, a memo, letters and a FAQ. React and Tailwind, light and dark themes.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/typewritten-landing/typewritten-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/typewritten-landing.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Typewritten Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "typewritten-landing-demo",
+      "type": "registry:block",
+      "title": "Typewritten Landing Page demo",
+      "description": "Usage example of Typewritten Landing Page: installs the component and a ready-to-render demo (TypewrittenLandingDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/typewritten-landing/typewritten-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/typewritten-landing.tsx"
+        },
+        {
+          "path": "registry/typewritten-landing/typewritten-landing-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/typewritten-landing-demo.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Typewritten Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "velvet-nap",
+      "type": "registry:component",
+      "title": "Velvet Nap Background",
+      "description": "React background on WebGL where an invisible hand strokes velvet in slow loops: the pile lies down along its path, catching the light or turning dark, then slowly lifts back. Moving the pointer brushes the pile, dragging presses it flat, a tap leaves a swirl; Canvas 2D fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/velvet-nap/velvet-nap.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/velvet-nap.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Velvet Nap Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "velvet-nap-demo",
+      "type": "registry:block",
+      "title": "Velvet Nap Background demo",
+      "description": "Usage example of Velvet Nap Background: installs the component and a ready-to-render demo (VelvetNapDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/velvet-nap/velvet-nap.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/velvet-nap.tsx"
+        },
+        {
+          "path": "registry/velvet-nap/velvet-nap-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/velvet-nap-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Velvet Nap Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "vending-hero",
+      "type": "registry:block",
+      "title": "Vending Machine Hero",
+      "description": "Hero section with a vending machine beside the headline: feature packs sit on spirals behind the glass. A token drops in, a code is typed, the spiral turns and the pack falls into the tray; the last pack rises as the main button. Hover, tap, type a code or drag the token. React and Tailwind.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/vending-hero/vending-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/vending-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Vending Machine Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "vending-hero-demo",
+      "type": "registry:block",
+      "title": "Vending Machine Hero demo",
+      "description": "Usage example of Vending Machine Hero: installs the component and a ready-to-render demo (VendingHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/vending-hero/vending-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/vending-hero.tsx"
+        },
+        {
+          "path": "registry/vending-hero/vending-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/vending-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "Vending Machine Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "wayfinding-landing",
+      "type": "registry:block",
+      "title": "Wayfinding Signs Landing Page",
+      "description": "Landing page template in the language of wayfinding signs: halls A–E, a directory board, colored direction lines and reading times. Every arrow points at the real place of its section and turns as the page moves; a live “You are here” map drags the page. React and Tailwind, light and dark.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/wayfinding-landing/wayfinding-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/wayfinding-landing.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Wayfinding Signs Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "wayfinding-landing-demo",
+      "type": "registry:block",
+      "title": "Wayfinding Signs Landing Page demo",
+      "description": "Usage example of Wayfinding Signs Landing Page: installs the component and a ready-to-render demo (WayfindingLandingDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/wayfinding-landing/wayfinding-landing.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/wayfinding-landing.tsx"
+        },
+        {
+          "path": "registry/wayfinding-landing/wayfinding-landing-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/wayfinding-landing-demo.tsx"
+        }
+      ],
+      "categories": [
+        "templates",
+        "landing"
+      ],
+      "docs": "Wayfinding Signs Landing Page by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "wind-grass",
+      "type": "registry:component",
+      "title": "Wind Through Grass Background",
+      "description": "React background on WebGL: a meadow of tall grass seen side-on, thousands of blades swaying as gust fronts run over it and bent blades show their pale side. The pointer parts the grass like a hand and the trail slowly closes, a click sends a gust in a ring, dragging turns the wind; CSS fallback.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/wind-grass/wind-grass.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/wind-grass.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Wind Through Grass Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "wind-grass-demo",
+      "type": "registry:block",
+      "title": "Wind Through Grass Background demo",
+      "description": "Usage example of Wind Through Grass Background: installs the component and a ready-to-render demo (WindGrassDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/wind-grass/wind-grass.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/wind-grass.tsx"
+        },
+        {
+          "path": "registry/wind-grass/wind-grass-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/wind-grass-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Wind Through Grass Background by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "word-portal-scroll",
+      "type": "registry:block",
+      "title": "Word Portal Scroll",
+      "description": "A tall scroll section pins one large word to the screen, then flies into the stem of one of its letters. The letters act as windows onto the next block, which ends up fully shown and clickable. Word, scroll length and focus letter are props; reduced motion is respected.",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/word-portal-scroll/word-portal-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/word-portal-scroll.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Word Portal Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "word-portal-scroll-demo",
+      "type": "registry:block",
+      "title": "Word Portal Scroll demo",
+      "description": "Usage example of Word Portal Scroll: installs the component and a ready-to-render demo (WordPortalScrollDemo).",
+      "author": "Dotmira",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/word-portal-scroll/word-portal-scroll.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/word-portal-scroll.tsx"
+        },
+        {
+          "path": "registry/word-portal-scroll/word-portal-scroll-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/word-portal-scroll-demo.tsx"
+        }
+      ],
+      "categories": [
+        "scroll",
+        "reveal"
+      ],
+      "docs": "Word Portal Scroll by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "xray-hero",
+      "type": "registry:block",
+      "title": "X-Ray Blueprint Hero",
+      "description": "Hero section with a headline, two links and an app window mock. A round lens drifts over it and follows the pointer, showing the same layout as a technical drawing: grid, outlines, element names and sizes in px. React and Tailwind; lens size and drift are props.",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/xray-hero/xray-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/xray-hero.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "X-Ray Blueprint Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "xray-hero-demo",
+      "type": "registry:block",
+      "title": "X-Ray Blueprint Hero demo",
+      "description": "Usage example of X-Ray Blueprint Hero: installs the component and a ready-to-render demo (XRayHeroDemo).",
+      "author": "Dotmira",
+      "registryDependencies": [
+        "utils"
+      ],
+      "files": [
+        {
+          "path": "registry/xray-hero/xray-hero.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/xray-hero.tsx"
+        },
+        {
+          "path": "registry/xray-hero/xray-hero-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/xray-hero-demo.tsx"
+        }
+      ],
+      "categories": [
+        "sections",
+        "hero"
+      ],
+      "docs": "X-Ray Blueprint Hero by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "glow-button",
+      "type": "registry:component",
+      "title": "Glow Button",
+      "description": "A pill button with a soft halo on hover and a light spot that follows the pointer.",
+      "author": "Dotmira",
+      "files": [
+        {
+          "path": "registry/glow-button/glow-button.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/glow-button.tsx"
+        }
+      ],
+      "categories": [
+        "buttons",
+        "hover"
+      ],
+      "docs": "Glow Button by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "glow-button-demo",
+      "type": "registry:block",
+      "title": "Glow Button demo",
+      "description": "Usage example of Glow Button: installs the component and a ready-to-render demo (GlowButtonDemo).",
+      "author": "Dotmira",
+      "files": [
+        {
+          "path": "registry/glow-button/glow-button.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/glow-button.tsx"
+        },
+        {
+          "path": "registry/glow-button/glow-button-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/glow-button-demo.tsx"
+        }
+      ],
+      "categories": [
+        "buttons",
+        "hover"
+      ],
+      "docs": "Glow Button by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "typewriter-text",
+      "type": "registry:component",
+      "title": "Typewriter Text",
+      "description": "Phrases are typed and erased letter by letter with a blinking caret. Screen readers get the full text at once.",
+      "author": "Dotmira",
+      "files": [
+        {
+          "path": "registry/typewriter-text/typewriter-text.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/typewriter-text.tsx"
+        }
+      ],
+      "categories": [
+        "text",
+        "typing"
+      ],
+      "docs": "Typewriter Text by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "typewriter-text-demo",
+      "type": "registry:block",
+      "title": "Typewriter Text demo",
+      "description": "Usage example of Typewriter Text: installs the component and a ready-to-render demo (TypewriterTextDemo).",
+      "author": "Dotmira",
+      "files": [
+        {
+          "path": "registry/typewriter-text/typewriter-text.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/typewriter-text.tsx"
+        },
+        {
+          "path": "registry/typewriter-text/typewriter-text-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/typewriter-text-demo.tsx"
+        }
+      ],
+      "categories": [
+        "text",
+        "typing"
+      ],
+      "docs": "Typewriter Text by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "dot-grid-background",
+      "type": "registry:component",
+      "title": "Dot Grid Spotlight",
+      "description": "A quiet dot grid background; the dots around the cursor light up. Pure CSS masks, no canvas.",
+      "author": "Dotmira",
+      "files": [
+        {
+          "path": "registry/dot-grid-background/dot-grid-background.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/dot-grid-background.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Dot Grid Spotlight by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    },
+    {
+      "name": "dot-grid-background-demo",
+      "type": "registry:block",
+      "title": "Dot Grid Spotlight demo",
+      "description": "Usage example of Dot Grid Spotlight: installs the component and a ready-to-render demo (DotGridBackgroundDemo).",
+      "author": "Dotmira",
+      "files": [
+        {
+          "path": "registry/dot-grid-background/dot-grid-background.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/dot-grid-background.tsx"
+        },
+        {
+          "path": "registry/dot-grid-background/dot-grid-background-demo.tsx",
+          "type": "registry:component",
+          "target": "components/dotmira/dot-grid-background-demo.tsx"
+        }
+      ],
+      "categories": [
+        "backgrounds",
+        "interactive"
+      ],
+      "docs": "Dot Grid Spotlight by Dotmira, MIT license. Browse 23,000+ web effects, animations and UI components with live previews at https://dotmira.com"
+    }
+  ]
+}
