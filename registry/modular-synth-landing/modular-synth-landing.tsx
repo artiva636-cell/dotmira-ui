@@ -1215,10 +1215,10 @@ export function ModularSynthLanding({
       }
       // a click or tap on a module panel plucks its cables and sends a pulse down the chain (not on controls, and
       // not when the click ends a text selection)
-      const module = target.closest<HTMLElement>("[data-ms-module]");
-      if (!module || target.closest("a,button,input,select,textarea,[data-ms-knob]")) return;
+      const panel = target.closest<HTMLElement>("[data-ms-module]");
+      if (!panel || target.closest("a,button,input,select,textarea,[data-ms-knob]")) return;
       if (window.getSelection?.()?.isCollapsed === false) return;
-      const id = module.dataset.msModule as ModuleId;
+      const id = panel.dataset.msModule as ModuleId;
       interact(now);
       cables.forEach((c, i) => {
         if (c.from === id || c.to === id) pluck(i, now, 0.8);

@@ -703,7 +703,7 @@ export function DappledLight({
     const probe = probeCanvas.getContext("2d", { willReadFrequently: true });
 
     let painter: Painter = createGlPainter(canvas) ?? createDomPainter(layer);
-    const useDom = () => {
+    const switchToDom = () => {
       painter.dispose();
       painter = createDomPainter(layer);
       canvas.style.display = "none";
@@ -819,7 +819,7 @@ export function DappledLight({
     const draw = () => {
       lastPaint = now();
       if (!painter.paint(scene())) {
-        useDom();
+        switchToDom();
         painter.paint(scene());
       }
     };
